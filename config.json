@@ -1,0 +1,11 @@
+{
+  "threshold_percent": 5,
+  "threshold_inclusive": true,
+  "baseline": "previous",
+  "price_kind": "displayed",
+  "history_days": 30,
+  "interval_minutes": 60,
+  "max_scrolls": 200,
+  "headless": true,
+  "browser_channel": "chrome"
+}
